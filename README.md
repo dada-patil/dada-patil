@@ -19,15 +19,17 @@ I explore data and build projects that turn it into useful analysis and interact
 ## Tools I use
 
 <p>
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-<img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+<a href="blogs/python.md"><img alt="Python — read the blog" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /></a>
+<a href="blogs/sql.md"><img alt="SQL — read the blog" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /></a>
+<a href="blogs/pandas.md"><img alt="pandas — read the blog" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" /></a>
+<a href="blogs/numpy.md"><img alt="NumPy — read the blog" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /></a>
+<a href="blogs/scikit-learn.md"><img alt="scikit-learn — read the blog" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /></a>
+<a href="blogs/streamlit.md"><img alt="Streamlit — read the blog" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
+<a href="blogs/excel.md"><img alt="Excel — read the blog" src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" /></a>
+<a href="blogs/jupyter.md"><img alt="Jupyter — read the blog" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" /></a>
 </p>
+
+<sub>Click a badge to read its guide.</sub>
 
 **Also used:** Matplotlib · Seaborn · MySQL · TF-IDF · Logistic Regression · PivotTables
 
@@ -158,4 +160,3 @@ A Python project repository.
 <sub>Projects and skills listed here are based on the public repositories. Awards, education, work experience, and performance numbers are omitted because they could not be verified from the repository information reviewed.</sub>
 
 </div>
-
