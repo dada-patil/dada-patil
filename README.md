@@ -1,30 +1,139 @@
-# Hi, I'm Vijay Patil 👋
+<div align="center">
 
-I'm building projects in **data analytics, machine learning, and Python development**. My work includes exploratory data analysis, Excel dashboards, SQL analysis, and small interactive apps.
+# Vijay Patil
 
-## Skills shown in my projects
+### Data Analytics · Machine Learning · Python
 
-- **Programming and data:** Python, SQL, pandas, NumPy
-- **Analysis and visualization:** exploratory data analysis (EDA), Matplotlib, Seaborn, Excel dashboards, PivotTables
-- **Machine learning:** scikit-learn, classification, model evaluation, TF-IDF, Logistic Regression
-- **Apps and tools:** Streamlit, MySQL, Jupyter Notebook
+Building practical projects with data, dashboards, SQL, and interactive apps.
 
-## Featured projects
+[![GitHub](https://img.shields.io/badge/GitHub-dada--patil-181717?style=for-the-badge&logo=github)](https://github.com/dada-patil)
 
-| Project | What it does | Tools |
-| --- | --- | --- |
-| [TicketIQ: Support Ticket Triage Assistant](https://github.com/dada-patil/Support-Ticket-Triage-Assistant-NLP) | Classifies support messages by category and priority, suggests routing and an SLA, and explains influential words. Its demo dataset is synthetic. | Python, TF-IDF, Logistic Regression, Streamlit |
-| [MNIST Handwritten Digit Classification](https://github.com/dada-patil/MNIST-Image-Classification) | Trains a digit classifier and provides an image upload app with shared image preprocessing. | Python, scikit-learn, Keras MNIST, Streamlit |
-| [Customer Churn Prediction](https://github.com/dada-patil/Customer_churn_prediction) | Interactive app for individual churn predictions and batch scoring from CSV data. | Python, scikit-learn, Streamlit |
-| [BankInsight](https://github.com/dada-patil/Bank-ML-Model) | Streamlit app for a bank classification model. | Python, scikit-learn, Streamlit |
-| [QuickRoute Logistics](https://github.com/dada-patil/Quickroute-Logistics) | SQL analysis of orders, delivery performance, drivers, vehicles, and failed deliveries. | MySQL, SQL |
-| [Agricultural Crop Yield Analysis](https://github.com/dada-patil/Agricultural-Crop-Yield-Analysis-Excel-) | Excel dashboard exploring crop yield and factors such as rainfall, irrigation, fertilizer, and season. | Microsoft Excel |
-| [Indian Banking Transactions Analysis](https://github.com/dada-patil/Indian-Banking-Data-Excel) | Excel dashboard project for transaction patterns, payment channels, regional activity, and potential fraud patterns. | Microsoft Excel |
-| [Cars24 Live Inventory Analytics](https://github.com/dada-patil/cars24-live-inventory-analytics) | Exploratory analysis of used-car listings, prices, mileage, fuel, transmission, brands, and cities. The README notes the sample has 14 listings, so findings are exploratory. | Python, pandas, NumPy, Matplotlib, Seaborn |
-| [Ride Booking EDA](https://github.com/dada-patil/ride-booking-eda-project) | Python exploratory analysis with visualizations using a synthetic practice dataset. | Python, pandas, NumPy, Matplotlib, Seaborn |
-| [Weather Forecasting](https://github.com/dada-patil/weather-forecasting) | A Python project repository. | Python |
+</div>
+
+---
+
+## About
+
+I explore data and build projects that turn it into useful analysis and interactive tools. My public repositories include work in exploratory data analysis, Excel dashboards, SQL, and machine learning.
+
+## Tools I use
+
+<p>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+</p>
+
+**Also used:** Matplotlib · Seaborn · MySQL · TF-IDF · Logistic Regression · PivotTables
+
+## Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎫 [TicketIQ](https://github.com/dada-patil/Support-Ticket-Triage-Assistant-NLP)
+A support ticket demo that predicts category and priority, suggests routing and an SLA, and highlights influential words.
+
+`Python` `TF-IDF` `Logistic Regression` `Streamlit`
+
+<sub>Uses a synthetic demo dataset.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔢 [Handwritten Digit Classification](https://github.com/dada-patil/MNIST-Image-Classification)
+Classifies handwritten digits and includes an image upload app with shared preprocessing.
+
+`Python` `scikit-learn` `Keras MNIST` `Streamlit`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📉 [Customer Churn Prediction](https://github.com/dada-patil/Customer_churn_prediction)
+Interactive customer predictions and batch scoring from CSV data.
+
+`Python` `scikit-learn` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+### 🚚 [QuickRoute Logistics](https://github.com/dada-patil/Quickroute-Logistics)
+SQL analysis of orders, delivery performance, drivers, vehicles, and failed deliveries.
+
+`MySQL` `SQL`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌾 [Crop Yield Analysis](https://github.com/dada-patil/Agricultural-Crop-Yield-Analysis-Excel-)
+An interactive dashboard exploring crop yield alongside rainfall, irrigation, fertilizer, and season.
+
+`Excel` `PivotTables` `Dashboards`
+
+</td>
+<td width="50%" valign="top">
+
+### 🏦 [Banking Transactions Analysis](https://github.com/dada-patil/Indian-Banking-Data-Excel)
+Dashboard analysis of transaction patterns, payment channels, regional activity, and potential fraud patterns.
+
+`Excel` `PivotTables` `Dashboards`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚘 [Cars24 Inventory Analytics](https://github.com/dada-patil/cars24-live-inventory-analytics)
+Explores used-car listings, prices, mileage, fuel, transmission, brands, and cities.
+
+`Python` `pandas` `NumPy` `Matplotlib` `Seaborn`
+
+<sub>The README notes a sample of 14 listings, so findings are exploratory.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🚕 [Ride Booking EDA](https://github.com/dada-patil/ride-booking-eda-project)
+Python exploratory analysis and visualizations using a synthetic practice dataset.
+
+`Python` `pandas` `NumPy` `Matplotlib` `Seaborn`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [BankInsight](https://github.com/dada-patil/Bank-ML-Model)
+A Streamlit app for a bank classification model.
+
+`Python` `scikit-learn` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌦️ [Weather Forecasting](https://github.com/dada-patil/weather-forecasting)
+A Python project repository.
+
+`Python`
+
+</td>
+</tr>
+</table>
 
 ## More repositories
+
+<details>
+<summary>Browse learning, assignment, and other repositories</summary>
 
 - [Exploratory Data Analysis with NumPy and pandas](https://github.com/dada-patil/Exploratory-Data-Analysis-included-Numpy-Pandas-Datasets-)
 - [Bank Management](https://github.com/dada-patil/Bank-Management)
@@ -38,6 +147,15 @@ I'm building projects in **data analytics, machine learning, and Python developm
 - [Desktop](https://github.com/dada-patil/Desktop)
 - [Task](https://github.com/dada-patil/Task) · [task1](https://github.com/dada-patil/task1) · [Task2](https://github.com/dada-patil/Task2) · [Task-3](https://github.com/dada-patil/Task-3) · [Task-4](https://github.com/dada-patil/Task-4) · [vp](https://github.com/dada-patil/vp)
 
-## About this profile
+</details>
 
-This README highlights projects and tools visible in my public repositories. I haven't listed awards, certificates, education, work experience, contact details, or performance numbers because I couldn't verify them from the repository information reviewed.
+---
+
+<div align="center">
+
+[See all repositories on GitHub →](https://github.com/dada-patil?tab=repositories)
+
+<sub>Projects and skills listed here are based on the public repositories. Awards, education, work experience, and performance numbers are omitted because they could not be verified from the repository information reviewed.</sub>
+
+</div>
+
